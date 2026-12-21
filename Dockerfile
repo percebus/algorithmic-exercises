@@ -1,4 +1,4 @@
-FROM python:3.14.7 AS base
+FROM python:3.14.11 AS base
 
 FROM base AS project
 WORKDIR /usr/app
