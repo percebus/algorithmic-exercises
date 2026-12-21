@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v6.0.2 (2026-12-21)
+
+### Bug Fixes
+
+- **Dockerfile**: `pyright[nodejs]`
+  ([#151](https://github.com/percebus/algorithmic-exercises/pull/151),
+  [`0d394b9`](https://github.com/percebus/algorithmic-exercises/commit/0d394b93684ed1040c36467f8ff586dffe4be9c1))
+
+
 ## v6.0.1 (2026-12-21)
 
 ### Bug Fixes
