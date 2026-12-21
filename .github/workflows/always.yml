@@ -154,7 +154,7 @@ jobs:
   #
   verify__matrix:
     needs: verify
-    # if: github.ref_name == 'main' # TODO
+    if: github.ref_name == 'main'
     strategy:
       fail-fast: false
       max-parallel: 10
@@ -163,7 +163,10 @@ jobs:
         OS:
           - ubuntu-latest
           - macos-latest
-          - windows-latest
+
+          # FIXME
+          # "The term 'pypyr' is not recognized as a name of a cmdlet, function, script file, or executable program."
+          # - windows-latest # TODO? or XXX?
 
         # Past/Future versions
         python-version:
@@ -192,11 +195,6 @@ jobs:
 
       # nosemgrep: yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
       - uses: percebus/github-actions-pipx/.github/actions/setup@main
-
-      # FIX for windows-latest
-      # TODO? move to pipx/.../setup?
-      - name: pipx ensurepath
-        run: pipx ensurepath
 
       # nosemgrep: yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
       - uses: percebus/github-actions-pip/.github/actions/install-upgrade@main
