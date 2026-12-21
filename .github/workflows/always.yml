@@ -154,7 +154,7 @@ jobs:
   #
   verify__matrix:
     needs: verify
-    if: github.ref_name == 'main'
+    # if: github.ref_name == 'main' # TODO
     strategy:
       fail-fast: false
       max-parallel: 10
@@ -168,7 +168,7 @@ jobs:
         # Past/Future versions
         python-version:
           - 3.14.x
-          # - 3.15.x # TODO
+          - 3.15.x
 
         # Different architectures
         architecture:
@@ -186,6 +186,9 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
           architecture: ${{ matrix.architecture }}
+
+      # nosemgrep: yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+      - uses: percebus/github-actions-pipx/.github/actions/setup@main
 
       # nosemgrep: yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
       - uses: percebus/github-actions-pip/.github/actions/install-upgrade@main
