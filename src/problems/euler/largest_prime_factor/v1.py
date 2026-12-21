@@ -1,9 +1,7 @@
-from typing import Optional
-
 from problems.euler.largest_prime_factor.prime.v1 import get_factors, is_prime_number
 
 
-def get_largest_prime_factor(x: int) -> Optional[int]:
+def get_largest_prime_factor(x: int) -> int | None:
     # fmt: off
     nums = [
         num

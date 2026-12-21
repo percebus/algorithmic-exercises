@@ -1,9 +1,12 @@
-from typing import Generator
+from typing import TYPE_CHECKING
 
 from problems.commons.utils import noop
 
+if TYPE_CHECKING:
+    from collections.abc import Generator
 
-def get_factors(x: int) -> Generator[tuple[int, int], None, None]:
+
+def get_factors(x: int) -> Generator[tuple[int, int]]:
     nums = range(x + 1)
     # fmt: off
     return (

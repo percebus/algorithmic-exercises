@@ -1,4 +1,4 @@
-from collections.abc import Generator
+from typing import TYPE_CHECKING
 from unittest.mock import patch
 
 import pytest
@@ -8,9 +8,12 @@ from problems.leetcode.easy.design_parking_system import ParkingSystem
 from problems.leetcode.easy.design_parking_system.car_type import CarType
 from problems.leetcode.easy.design_parking_system.processing.processor import BatchProcessor
 
+if TYPE_CHECKING:
+    from collections.abc import Generator
+
 
 @pytest.fixture(name="batch_processor")
-def fixture_batch_processor() -> Generator[BatchProcessor, None, None]:
+def fixture_batch_processor() -> Generator[BatchProcessor]:
     # Before each test
     processor = BatchProcessor()
 

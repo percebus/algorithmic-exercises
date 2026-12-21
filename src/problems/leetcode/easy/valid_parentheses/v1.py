@@ -1,5 +1,3 @@
-from typing import Optional
-
 brackets = {"[": "]", "{": "}", "(": ")"}
 
 
@@ -23,7 +21,7 @@ def is_valid(string: str) -> bool:
         if is_opening:
             opened.append(char)
         elif is_closing:
-            last_opened: Optional[str] = opened[-1] if opened else None
+            last_opened: str | None = opened[-1] if opened else None
             if char == brackets.get(last_opened):  # type: ignore
                 opened.pop()
             else:

@@ -2,6 +2,7 @@
 import os
 import xml.etree.ElementTree as ET
 
+
 def pytest_sessionfinish(session, exitstatus):
     """
     Core pytest hook that executes at the end of the session.

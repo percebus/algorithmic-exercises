@@ -1,5 +1,3 @@
-from typing import Optional
-
 from hamcrest import assert_that, equal_to
 
 from . import sum_multiples
@@ -7,7 +5,7 @@ from . import sum_multiples
 multiples = [3, 5]
 
 
-def test(limit: int, expected: Optional[int] = None) -> None:
+def test(limit: int, expected: int | None = None) -> None:
     result: int = sum_multiples(limit, multiples)
     assert_that(result, equal_to(expected))
     print("✅", end="")

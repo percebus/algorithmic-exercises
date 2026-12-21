@@ -14,7 +14,7 @@ def _test__parse__two_sum__given() -> None:
 
 def test_format() -> None:
     array_string: str = "[2, 7, 11, 15]"
-    actual_string: str = "an {array} of integer numbers".format(array=array_string)
+    actual_string: str = f"an {array_string} of integer numbers"
     expected_string: str = "an [2, 7, 11, 15] of integer numbers"
     assert_that(actual_string, equal_to(expected_string))
 

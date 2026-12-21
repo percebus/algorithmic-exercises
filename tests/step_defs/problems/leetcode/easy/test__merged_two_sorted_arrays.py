@@ -1,4 +1,4 @@
-from typing import Any, Optional
+from typing import Any
 
 from hamcrest import assert_that, equal_to, is_
 from pytest_bdd import given, parsers, scenarios, then, when
@@ -35,7 +35,7 @@ def build_linked_list(numbers: list[int]) -> ListNode:
     return headListNode
 
 
-def parse_linked_list(string: str) -> Optional[ListNode]:
+def parse_linked_list(string: str) -> ListNode | None:
     """Parses a string representation of a linked list into a ListNode."""
     if string == "None":
         return None
@@ -45,7 +45,7 @@ def parse_linked_list(string: str) -> Optional[ListNode]:
     return headListNode
 
 
-def extract_linked_list_values(head: Optional[ListNode]) -> list[int]:
+def extract_linked_list_values(head: ListNode | None) -> list[int]:
     """Extracts values from a linked list into a list of integers."""
     values: list[int] = []
     current = head
@@ -61,15 +61,15 @@ def extract_linked_list_values(head: Optional[ListNode]) -> list[int]:
     converters={"list1": parse_linked_list, "list2": parse_linked_list},
     target_fixture="context",
 )
-def given_the_heads_of_two_sorted_linked_lists(list1: Optional[ListNode], list2: Optional[ListNode]) -> dict[str, Any]:
+def given_the_heads_of_two_sorted_linked_lists(list1: ListNode | None, list2: ListNode | None) -> dict[str, Any]:
     return {"list1": list1, "list2": list2}
 
 
 @when("merge_sorted_arrays is invoked")
 def when_merge_sorted_arrays_is_invoked(context: dict[str, Any]) -> None:
-    aListNode: Optional[ListNode] = context["list1"]
-    anotherListNode: Optional[ListNode] = context["list2"]
-    resultingListNode: Optional[ListNode] = merge_two_sorted_lists(aListNode, anotherListNode)
+    aListNode: ListNode | None = context["list1"]
+    anotherListNode: ListNode | None = context["list2"]
+    resultingListNode: ListNode | None = merge_two_sorted_lists(aListNode, anotherListNode)
     context["result"] = resultingListNode
 
 
@@ -77,8 +77,8 @@ def when_merge_sorted_arrays_is_invoked(context: dict[str, Any]) -> None:
     parsers.parse("it returns the {head} of the merged linked list"),
     converters={"head": parse_linked_list},
 )
-def then_it_returns_the_head_of_the_merged_linked_list(context: dict[str, Any], head: Optional[ListNode]) -> None:
-    result: Optional[ListNode] = context["result"]
+def then_it_returns_the_head_of_the_merged_linked_list(context: dict[str, Any], head: ListNode | None) -> None:
+    result: ListNode | None = context["result"]
     if head is None:
         assert_that(result, is_(None))
     else:
@@ -90,9 +90,9 @@ def then_it_returns_the_head_of_the_merged_linked_list(context: dict[str, Any], 
     parsers.parse("it merges the two lists into one sorted list {result}"),
     converters={"result": parse_linked_list},
 )
-def then_it_merges_the_two_lists_into_one_sorted_list(context: dict[str, Any], result: Optional[ListNode]) -> None:
-    expectedListNode: Optional[ListNode] = result
-    actualListNode: Optional[ListNode] = context["result"]
+def then_it_merges_the_two_lists_into_one_sorted_list(context: dict[str, Any], result: ListNode | None) -> None:
+    expectedListNode: ListNode | None = result
+    actualListNode: ListNode | None = context["result"]
     if expectedListNode is None:
         assert_that(actualListNode, equal_to(expectedListNode))
         assert_that(actualListNode, is_(None))

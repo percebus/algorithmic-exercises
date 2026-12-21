@@ -1,5 +1,4 @@
 import logging
-from typing import Optional
 
 from problems.commons.palindromes.check.reversing import is_palindrome
 
@@ -15,7 +14,7 @@ def get_limits(chars: int) -> tuple[int, int]:
 
 def get_largest_paindrome_product(minimum: int, maximum: int) -> tuple[int, int]:
     ceiling = maximum * maximum
-    results: list[Optional[tuple[int, int]]] = [None] * (ceiling + 1)
+    results: list[tuple[int, int] | None] = [None] * (ceiling + 1)
 
     # FIXME brute force
     for x in reversed(range(minimum, maximum + 1)):

@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from typing import Any, ClassVar, Type
+from typing import Any, ClassVar
 
 from problems.leetcode.easy.design_parking_system.processing.protocol import BatchProcessorProtocol
 from problems.leetcode.easy.design_parking_system.v2 import ParkingSystem
@@ -7,7 +7,7 @@ from problems.leetcode.easy.design_parking_system.v2 import ParkingSystem
 
 @dataclass
 class BatchProcessor(BatchProcessorProtocol):
-    classes: ClassVar[dict[str, Type[Any]]] = {
+    classes: ClassVar[dict[str, type[Any]]] = {
         "ParkingSystem": ParkingSystem,
     }
 

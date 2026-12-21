@@ -1,5 +1,8 @@
 import pprint as _pprint
-from collections.abc import Callable
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from collections.abc import Callable
 
 oPrettyPrinter = _pprint.PrettyPrinter(indent=3)
 

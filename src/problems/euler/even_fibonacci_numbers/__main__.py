@@ -1,11 +1,9 @@
-from typing import Optional
-
 from hamcrest import assert_that, equal_to
 
 from . import sum_fibonacci_evens
 
 
-def test(limit: int, expected: Optional[int] = None) -> None:
+def test(limit: int, expected: int | None = None) -> None:
     result = sum_fibonacci_evens(limit)
     assert_that(result, equal_to(expected))
     print("✅", end="")
