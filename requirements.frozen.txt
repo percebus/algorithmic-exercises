@@ -1,13 +1,13 @@
--e git+https://github.com/percebus/algorithmic-exercises@58119f97d58cd9194cb1e1995bf83c95494a7108#egg=algorithmic_exercises
+-e git+https://github.com/percebus/algorithmic-exercises@e8e55cd80411fc02aab7708b1f5c64131fd8c5d7#egg=algorithmic_exercises
 annotated-types==0.8.0
-argcomplete==3.7.2
+argcomplete==3.9.3
 ast_serialize==0.8.0
 astroid==4.0.4
-click==8.5.0
+click==8.5.1
 coverage==7.16.0
 dill==0.4.1
 docutils==0.23
-filelock==3.32.5
+filelock==4.7.0
 flake8==7.3.0
 gherkin-official==29.0.0
 gil==1.25.0.0
@@ -32,7 +32,7 @@ pandas-stubs==3.0.5.260730
 parse==1.22.1
 parse_type==0.6.6
 pathspec==1.1.1
-pipx==1.17.2
+pipx==1.22.0
 platformdirs==4.11.5
 pluggy==1.6.0
 pycodestyle==2.14.0

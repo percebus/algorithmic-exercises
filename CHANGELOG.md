@@ -2,6 +2,20 @@
 
 <!-- version list -->
 
+## v6.0.1 (2026-12-21)
+
+### Bug Fixes
+
+- **`workflows`**: `pipx` w/ `setup`
+  ([#150](https://github.com/percebus/algorithmic-exercises/pull/150),
+  [`e8e55cd`](https://github.com/percebus/algorithmic-exercises/commit/e8e55cd80411fc02aab7708b1f5c64131fd8c5d7))
+
+### Chores
+
+- Remove secrets ([#149](https://github.com/percebus/algorithmic-exercises/pull/149),
+  [`8d7472a`](https://github.com/percebus/algorithmic-exercises/commit/8d7472abe80cead952b4107faf5d98349d58b0e2))
+
+
 ## v6.0.0 (2026-09-05)
 
 ### Bug Fixes
