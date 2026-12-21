@@ -140,6 +140,9 @@ jobs:
       - uses: percebus/github-actions-python/.github/actions/setup@main
 
       # nosemgrep: yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
+      - uses: percebus/github-actions-pipx/.github/actions/setup@main
+
+      # nosemgrep: yaml.github-actions.security.github-actions-mutable-action-tag.github-actions-mutable-action-tag
       - uses: percebus/github-actions-node/.github/actions/setup@main
 
       - name: scripts/setup_ci.ba.sh
