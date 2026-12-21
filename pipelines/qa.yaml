@@ -20,24 +20,24 @@ steps:
   - name: pypyr.steps.shell
     run: "{clean}"
     in:
-      cmd: "pipx run -- pypyr clean path={path}"
+      cmd: "pypyr clean path={path}"
 
   - name: pypyr.steps.shell
     run: "{format}"
     in:
-      cmd: "pipx run -- pypyr format path={path} npm={npm} lint=False"
+      cmd: "pypyr format path={path} npm={npm} lint=False"
 
   - name: pypyr.steps.shell
     run: "{lint}"
     in:
-      cmd: "pipx run -- pypyr lint path={path} npm={npm} stats={stats}"
+      cmd: "pypyr lint path={path} npm={npm} stats={stats}"
 
   - name: pypyr.steps.shell
     run: "{test}"
     in:
-      cmd: "pipx run -- pypyr test path={path} lint=False stats={stats}"
+      cmd: "pypyr test path={path} lint=False stats={stats}"
 
   - name: pypyr.steps.shell
     run: "{integration}"
     in:
-      cmd: "pipx run -- pypyr test path={path} integration=True stats=False lint=False"
+      cmd: "pypyr test path={path} integration=True stats=False lint=False"

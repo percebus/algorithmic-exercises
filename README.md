@@ -39,7 +39,7 @@
 
 ### Python
 
-- ![Python](https://img.shields.io/badge/python-3.14.x-yellow.svg) ![Python](https://img.shields.io/badge/python-3.14.7-yellow.svg)
+- ![Python](https://img.shields.io/badge/python-3.14.x-yellow.svg) ![Python](https://img.shields.io/badge/python-3.14.11-yellow.svg)
 
 ### Operating Systems
 
