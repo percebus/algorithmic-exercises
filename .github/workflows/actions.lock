@@ -112,7 +112,7 @@ dependencies:
         repo_id: 933782845
     'percebus/github-actions-pipx@main':
         ref: 'main'
-        commit: 'sha1-c987f7b03f109d627ded1e04cf311bfe2584f794'
+        commit: 'sha1-871cb6546ff1cd8fdd1935274e2d07400524cb0d'
         owner_id: 5483088
         repo_id: 934490815
     'percebus/github-actions-poetry@main':
