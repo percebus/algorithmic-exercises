@@ -1,6 +1,6 @@
--e git+ssh://git@github.com/percebus/algorithmic-exercises.git@82e028a7a83f7f4c66c50d905c940af90a57a8e4#egg=algorithmic_exercises
+-e git+ssh://git@github.com/percebus/algorithmic-exercises.git@5e67ba2dda90d4a8b44f6902de995dcfafd9fbf7#egg=algorithmic_exercises
 annotated-types==0.8.0
-argcomplete==3.9.3
+argcomplete==3.7.2
 ast_serialize==0.8.0
 astroid==4.0.4
 click==8.5.0
