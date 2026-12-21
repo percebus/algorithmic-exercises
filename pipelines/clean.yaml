@@ -12,4 +12,4 @@ steps:
 pyclean:
   - name: pypyr.steps.shell
     in:
-      cmd: pyclean . --debris
+      cmd: pipx run -- pyclean . --debris

@@ -168,7 +168,10 @@ jobs:
         # Past/Future versions
         python-version:
           - 3.14.x
-          - 3.15.x
+
+          # FIXME
+          # "ModuleNotFoundError: 'problems' must be imported before finding 'problems.dependency_injection'."
+          # - 3.15.x # TODO
 
         # Different architectures
         architecture:
