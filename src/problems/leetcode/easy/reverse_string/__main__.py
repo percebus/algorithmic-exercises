@@ -1,11 +1,9 @@
-from typing import Optional
-
 from hamcrest import assert_that, equal_to
 
 from problems.leetcode.easy.reverse_string import reverse_string
 
 
-def test(chars: list[str], expected: Optional[list[str]] = None) -> None:
+def test(chars: list[str], expected: list[str] | None = None) -> None:
     reverse_string(chars)
     actual_string: str = "".join(chars)
     expected_string: str = "".join(expected or [])

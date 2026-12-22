@@ -1,5 +1,4 @@
 from abc import ABC, abstractmethod
-from typing import Optional
 
 # SRC: https://leetcode.com/problems/two-sum/
 #
@@ -18,7 +17,7 @@ class SolutionBase(ABC):
     """An Interface for the two sum problem Solution class."""
 
     @abstractmethod
-    def twoSum(self, nums: list[int], target: int) -> Optional[tuple[int, int]]:
+    def twoSum(self, nums: list[int], target: int) -> tuple[int, int] | None:
         """
         SolutionInterface.twoSum.
 

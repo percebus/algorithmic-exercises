@@ -1,6 +1,7 @@
-from typing import Optional, Protocol, runtime_checkable
+from typing import TYPE_CHECKING, Protocol, runtime_checkable
 
-from problems.leetcode.easy.merge_two_sorted_lists.list_node import ListNode
+if TYPE_CHECKING:
+    from problems.leetcode.easy.merge_two_sorted_lists.list_node import ListNode
 
 """
 SRC: https://leetcode.com/problems/merge-two-sorted-lists/
@@ -15,7 +16,7 @@ Return the head of the merged linked list.
 
 @runtime_checkable  # NOTE: Allows for isinstance check.
 class SolutionProtocol(Protocol):
-    def mergeTwoLists(self, list1: Optional[ListNode], list2: Optional[ListNode]) -> Optional[ListNode]:
+    def mergeTwoLists(self, list1: ListNode | None, list2: ListNode | None) -> ListNode | None:
         """Merge Two Sorted Lists.
 
         Args:

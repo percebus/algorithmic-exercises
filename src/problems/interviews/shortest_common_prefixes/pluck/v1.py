@@ -1,4 +1,7 @@
-from ..types import NestedStrDict
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from ..types import NestedStrDict
 
 
 def pluck(data: NestedStrDict) -> list[str]:

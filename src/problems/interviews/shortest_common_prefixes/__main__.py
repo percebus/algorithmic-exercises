@@ -1,11 +1,9 @@
-from typing import Optional
-
 from hamcrest import assert_that, equal_to
 
 from . import get_prefixes
 
 
-def test(words: list[str], expected: Optional[list[str]] = None) -> None:
+def test(words: list[str], expected: list[str] | None = None) -> None:
     actual = get_prefixes(words)
     assert_that(expected, equal_to(actual))
     print("✅", end="")

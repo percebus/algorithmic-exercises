@@ -1,5 +1,5 @@
 from dotenv import load_dotenv
-from lagom import Container
+from lagom import Container  # noqa: TC002
 
 from problems.commons.printing import pprint
 from problems.config.os_environ.settings import Settings

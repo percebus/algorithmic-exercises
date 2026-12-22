@@ -21,7 +21,7 @@ class Configuration:
     def configure_logging(self) -> None:
         _path: str = self.settings.logging_config or ""
 
-        with open(_path, "r", encoding="utf-8") as f:
+        with open(_path, encoding="utf-8") as f:
             logging_config = json.load(f)
 
         logging.config.dictConfig(logging_config)

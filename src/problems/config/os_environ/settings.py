@@ -1,4 +1,4 @@
-from typing import Any, Optional
+from typing import Any
 
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -15,11 +15,11 @@ class Settings(BaseSettings):
         ),
     )
 
-    debug: Optional[bool] = Field(default=False)
+    debug: bool | None = Field(default=False)
 
     # pylint: disable=W0108 # unnecessary-lambda
-    logging_config: Optional[str] = Field(default="config/logging.json")
+    logging_config: str | None = Field(default="config/logging.json")
     # pylint: enable=W0108
 
-    def safe_model_dump(self) -> Optional[dict[str, Any]]:
+    def safe_model_dump(self) -> dict[str, Any] | None:
         return self.model_dump() if self.debug else None

@@ -1,8 +1,12 @@
-from typing import Iterable
+from typing import TYPE_CHECKING
 
-from problems.leetcode.medium.rotate_image._typing import MatrixType, RowType
 from problems.leetcode.medium.rotate_image.protocol import SolutionProtocol
 from problems.leetcode.medium.rotate_image.util import update_matrix
+
+if TYPE_CHECKING:
+    from collections.abc import Iterable
+
+    from problems.leetcode.medium.rotate_image._typing import MatrixType, RowType
 
 
 class Solution(SolutionProtocol):

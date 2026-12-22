@@ -1,4 +1,4 @@
-from typing import Any, Optional
+from typing import Any
 
 from hamcrest import assert_that, equal_to
 from pytest_bdd import given, parsers, scenarios, then, when
@@ -16,7 +16,7 @@ def given_a_limit_number(number: int) -> dict[str, Any]:
 @when("I run get_largest_prime_factor")
 def when_I_run__get_largest_prime_factor(context: dict[str, Any]) -> dict[str, Any]:
     number: int = context["number"]
-    result: Optional[int] = get_largest_prime_factor(number)
+    result: int | None = get_largest_prime_factor(number)
     context["result"] = result
     return context
 

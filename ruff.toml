@@ -1,10 +1,19 @@
 line-length = 150
 indent-width = 4
 show-fixes = true
-exclude = [".git", "typings", "conftest.py", "*.md"]
+exclude = [
+    ".git",
+    ".venv",
+    ".pytest_cache",
+    ".ruff_cache",
+    "__pycache__",
+    "typings",
+    "conftest.py", 
+    "*.md"
+]
 
-# Minimum Python version: 3.12
-target-version = "py312"
+# Minimum Python version: 3.14
+target-version = "py314"
 
 [format]
 
@@ -24,18 +33,28 @@ line-ending = "auto"
 
 [lint]
 select = [
+    "C4",  # flake8-comprehensions
     "D",   # Docstrings
     "E",   # pycodestyle
     "F",   # Pyflakes
     "I",   # isort
-    "PL",  # PyLint
+    "ICN", # flake8-import-conventions
+    "ISC", # flake8-implicit-str-concat
+    # "N",   # pep8-naming
+    "PL",  # PylLint
     "SIM", # flake8-simplify
+    "TCH", # flake8-type-checking
     "TID", # flake8-tidy-imports
+    "UP",  # pyupgrade PEP604
     "W",   # warning
 ]
 
 # Additional rules
-extend-select = ["C4", "SIM", "TCH"]
+# "This is particularly useful in mono repositories
+#  where you want to establish a base standard for the entire company
+#  but allow projects to customize the configuration to best fit their needs."
+extend-select = [
+]
 
 fixable = ["ALL"]
 ignore = [
@@ -50,4 +69,6 @@ ignore = [
 convention = "numpy"
 
 [lint.per-file-ignores]
-"tests/*" = ["D"]
+"tests/*" = ["D", "N"]
+
+fixable = ["ALL"]

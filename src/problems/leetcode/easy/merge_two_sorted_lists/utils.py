@@ -1,9 +1,7 @@
-from typing import Optional
-
 from problems.leetcode.easy.merge_two_sorted_lists.list_node import ListNode
 
 
-def list_to_nodes(numbers: list[int]) -> Optional[ListNode]:
+def list_to_nodes(numbers: list[int]) -> ListNode | None:
     firstListNode = ListNode()
     currentListNode = firstListNode
     for number in numbers:
@@ -14,7 +12,7 @@ def list_to_nodes(numbers: list[int]) -> Optional[ListNode]:
     return firstListNode.next
 
 
-def nodes_to_list(node: Optional[ListNode]) -> list[int]:
+def nodes_to_list(node: ListNode | None) -> list[int]:
     numbers: list[int] = []
     currentNode = node
     while currentNode:

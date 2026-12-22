@@ -1,7 +1,7 @@
 from typing import TYPE_CHECKING
 
 from dotenv import load_dotenv
-from lagom import Container
+from lagom import Container  # noqa: TC002 # FIXME?
 
 # TODO make each module self contained and importable
 # TODO or perhaps look recursively for all '__main__' modules in the problems directory

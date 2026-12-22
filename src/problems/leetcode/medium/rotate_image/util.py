@@ -1,4 +1,7 @@
-from problems.leetcode.medium.rotate_image._typing import MatrixType
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from problems.leetcode.medium.rotate_image._typing import MatrixType
 
 
 def update_matrix(target_matrix: MatrixType, new_matrix: MatrixType) -> None:

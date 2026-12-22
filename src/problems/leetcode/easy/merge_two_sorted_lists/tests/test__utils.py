@@ -1,5 +1,3 @@
-from typing import Optional
-
 from hamcrest import assert_that, equal_to, instance_of, is_, is_not
 
 from problems.leetcode.easy.merge_two_sorted_lists.list_node import ListNode
@@ -38,7 +36,7 @@ def test__1_1_2_3_4_4__gets_converted_to_and_from_nodes() -> None:
 
 def test__empty__gets_converted_to_and_from_nodes() -> None:
     original_list: list[int] = []
-    first_node: Optional[ListNode] = list_to_nodes(original_list)
+    first_node: ListNode | None = list_to_nodes(original_list)
     assert_that(first_node, is_not(instance_of(ListNode)))  # type: ignore[arg-type]
     assert_that(first_node, is_(None))  # type: ignore[misc]
 

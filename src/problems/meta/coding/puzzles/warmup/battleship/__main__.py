@@ -1,5 +1,3 @@
-from typing import List
-
 from hamcrest import assert_that, equal_to
 
 from . import getHitProbability
@@ -7,7 +5,7 @@ from . import getHitProbability
 # pylint: disable=invalid-name
 
 
-def test(R: int, C: int, G: List[List[int]], expected: float) -> None:
+def test(R: int, C: int, G: list[list[int]], expected: float) -> None:
     result = getHitProbability(R, C, G)
     assert_that(result, equal_to(expected))
     print("✅", end="")

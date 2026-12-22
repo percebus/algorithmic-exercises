@@ -1,7 +1,8 @@
 import string
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
-from ..types import NestedStrDict
+if TYPE_CHECKING:
+    from ..types import NestedStrDict
 
 
 def categorize(words: list[str]) -> NestedStrDict:

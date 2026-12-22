@@ -1,7 +1,11 @@
+from typing import TYPE_CHECKING
+
 from hamcrest import assert_that, equal_to
 
 from problems.leetcode.medium.rotate_image import rotate
-from problems.leetcode.medium.rotate_image._typing import MatrixType
+
+if TYPE_CHECKING:
+    from problems.leetcode.medium.rotate_image._typing import MatrixType
 
 
 def test(matrix: MatrixType, expected: MatrixType) -> None:

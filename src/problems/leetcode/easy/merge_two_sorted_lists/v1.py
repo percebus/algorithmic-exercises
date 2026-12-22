@@ -1,7 +1,5 @@
 """v1 implementation."""
 
-from typing import Optional
-
 from problems.leetcode.easy.merge_two_sorted_lists.list_node import ListNode
 from problems.leetcode.easy.merge_two_sorted_lists.protocol import SolutionProtocol
 
@@ -10,7 +8,7 @@ class Solution(SolutionProtocol):
     """Solution class."""
 
     # Time Complexity: O(M+N)
-    def mergeTwoLists(self, list1: Optional[ListNode], list2: Optional[ListNode]) -> Optional[ListNode]:
+    def mergeTwoLists(self, list1: ListNode | None, list2: ListNode | None) -> ListNode | None:
         """
         v1.Solution.mergeTwoLists.
 

@@ -1,5 +1,9 @@
-from problems.leetcode.medium.rotate_image._typing import MatrixType
+from typing import TYPE_CHECKING
+
 from problems.leetcode.medium.rotate_image.protocol import SolutionProtocol
+
+if TYPE_CHECKING:
+    from problems.leetcode.medium.rotate_image._typing import MatrixType
 
 
 # Google's Solution (Gemini?)

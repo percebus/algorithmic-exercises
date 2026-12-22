@@ -1,6 +1,8 @@
 import string
+from typing import TYPE_CHECKING
 
-from ..types import NestedStrDict
+if TYPE_CHECKING:
+    from ..types import NestedStrDict
 
 
 # FIXME change signature

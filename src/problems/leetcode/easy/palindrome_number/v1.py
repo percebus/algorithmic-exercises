@@ -1,4 +1,7 @@
-from .protocol import SolutionProtocol
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from .protocol import SolutionProtocol
 
 
 # NOTE: Look mom, no inheritance!
