@@ -1,4 +1,4 @@
--e git+https://github.com/percebus/algorithmic-exercises@0d394b93684ed1040c36467f8ff586dffe4be9c1#egg=algorithmic_exercises
+-e git+https://github.com/percebus/algorithmic-exercises@9e5152a849763e88f5b955df1aed82fb12799039#egg=algorithmic_exercises
 annotated-types==0.8.0
 argcomplete==3.9.3
 ast_serialize==0.8.0

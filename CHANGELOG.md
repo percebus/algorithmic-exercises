@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v6.0.3 (2026-12-22)
+
+### Bug Fixes
+
+- **`ruff`**: Latest ([#152](https://github.com/percebus/algorithmic-exercises/pull/152),
+  [`9e5152a`](https://github.com/percebus/algorithmic-exercises/commit/9e5152a849763e88f5b955df1aed82fb12799039))
+
+
 ## v6.0.2 (2026-12-21)
 
 ### Bug Fixes
