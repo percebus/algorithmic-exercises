@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v6.0.4 (2026-12-23)
+
+### Bug Fixes
+
+- **`workflows/security`**: Added `queue`
+  ([#153](https://github.com/percebus/algorithmic-exercises/pull/153),
+  [`2e0b494`](https://github.com/percebus/algorithmic-exercises/commit/2e0b494244e5408dd5c05e9024afeb616f028d2e))
+
+
 ## v6.0.3 (2026-12-22)
 
 ### Bug Fixes
